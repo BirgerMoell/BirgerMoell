@@ -12,7 +12,13 @@ I lead the AI foundation models team at NAISS. We train Swedish models on Berzel
 
 ## [Renaissance Labs](https://renaissancelabs.eu/)
 
-I founded Renaissance Labs to help independent researchers build AI models together. You can start with another lab’s training recipe, reproduce the experiment, and share what you learned. We also make courses, maps, and films for people learning how to train models.
+I founded Renaissance Labs to help independent researchers build AI models together. You can start with another lab’s training recipe, reproduce the experiment, and share what you learned.
+
+**[Open Labs Atlas](https://labs.renaissancelabs.eu/)** maps 265 AI research teams across 63 countries. Pick a lab to see which model weights, datasets, and code it shares. [Browse the source](https://github.com/RenaissanceLabs-EU/labs-atlas).
+
+- [Open Data Atlas](https://data.renaissancelabs.eu/) maps available training data and gaps by country and language.
+- [Open Evals Atlas](https://evals.renaissancelabs.eu/) lets you compare evaluation methods across 94 languages and build a test suite in your browser.
+- [Lean Arena](https://math.renaissancelabs.eu/) maps 63 areas of mathematics and lets models practice writing proofs that Lean checks.
 
 [Explore the lab](https://renaissancelabs.eu/) · [Find us on GitHub](https://github.com/RenaissanceLabs-EU) · [Join the Discord](https://discord.gg/6JUezWZbAm)
 
