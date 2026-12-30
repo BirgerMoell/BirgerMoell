@@ -1,10 +1,26 @@
 # Birger Moëll
 
+**Director of AI Foundation Models at [NAISS](https://ai.naiss.se/) · Founder of [Renaissance Labs](https://renaissancelabs.eu/)**
+
+I work on open Swedish foundation models and share the recipes behind them so other researchers can reproduce a training run, change one thing, and see what happens.
+
+## [Foundation Models at NAISS](https://ai.naiss.se/)
+
+I lead the AI foundation models team at NAISS. We train Swedish models on Berzelius, a national supercomputer in Linköping, and publish the model weights, training data, and evaluation results.
+
+[Explore our models and datasets](https://ai.naiss.se/) · [Browse the project on GitHub](https://github.com/BirgerMoell/foundation-naiss)
+
+## [Renaissance Labs](https://renaissancelabs.eu/)
+
+I founded Renaissance Labs to help independent researchers build AI models together. You can start with another lab’s training recipe, reproduce the experiment, and share what you learned. We also make courses, maps, and films for people learning how to train models.
+
+[Explore the lab](https://renaissancelabs.eu/) · [Find us on GitHub](https://github.com/RenaissanceLabs-EU) · [Join the Discord](https://discord.gg/6JUezWZbAm)
+
+## About me
+
+I’m a licensed psychologist and painter with a PhD from KTH in AI for medicine. I co-founded [Eir Space](https://eir.space/), worked on OpenEuroLLM at AI Sweden, and taught computational linguistics at Uppsala University.
+
 <img width="650" src="./assets/abstract.png" alt="Abstract geometric artwork" />
-
-I’m a licensed clinical psychologist and AI researcher. I study how well language models work in Swedish and other European languages, especially when people use them to make sense of their health.
-
-I’m a Senior Research Scientist at [AI Sweden](https://www.ai.se/sv/ai-labs/sprakteknologier-nlu), a Senior Lecturer in Computational Linguistics at [Uppsala University](https://www.uu.se/en/contact-and-organisation/staff?query=N26-41), and a co-founder of [Eir Space](https://eir.space/). My PhD at KTH focused on evaluating AI in medicine.
 
 [Website](https://birgermoell.com/) · [Google Scholar](https://scholar.google.com/citations?user=4lPZnEAAAAAJ) · [Hugging Face](https://huggingface.co/birgermoell) · [LinkedIn](https://www.linkedin.com/in/birgermoell)
 
@@ -59,7 +75,7 @@ Try saying *pa-ta-ka* several times in a row. The timing of those syllables is o
 
 ## Writing and teaching
 
-At Uppsala I teach computational linguistics and information retrieval. I also write about what happens when people bring AI into the classroom, the clinic, and everyday life.
+I write about what happens when people bring AI into the classroom, the clinic, and everyday life.
 
 - [What Students Actually Did With AI](https://birgermoell.com/blog/what-students-did-with-ai)
 - [The Patient Should Be the Integration Point](https://birgermoell.com/blog/patient-as-integration-point)
