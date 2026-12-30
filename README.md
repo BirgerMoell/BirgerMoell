@@ -1,75 +1,41 @@
-
 # Birger Moëll
-<img width="650px" src="./assets/abstract.png" alt="Abstract geometric artwork" width="100%" />
 
-I build AI systems for healthcare, language, and human wellbeing.
+<img width="650" src="./assets/abstract.png" alt="Abstract geometric artwork" />
 
-My work sits between research and production: evaluating medical AI, building open health infrastructure, developing language and speech technology, and turning clinical questions into usable software. I am a licensed clinical psychologist, PhD from KTH Royal Institute of Technology with a thesis on AI evaluation in medicine, Senior Research Scientist at AI Sweden, Senior Lecturer in Computational Linguistics at Uppsala University, and co-founder of Eir Space.
+I’m a licensed clinical psychologist and AI researcher. I study how well language models work in Swedish and other European languages, especially when people use them to make sense of their health.
 
-## Current Work
+I’m a Senior Research Scientist at [AI Sweden](https://www.ai.se/sv/ai-labs/sprakteknologier-nlu), a Senior Lecturer in Computational Linguistics at [Uppsala University](https://www.uu.se/en/contact-and-organisation/staff?query=N26-41), and a co-founder of [Eir Space](https://eir.space/). My PhD at KTH focused on evaluating AI in medicine.
 
-| Role | Focus |
+[Website](https://birgermoell.com/) · [Google Scholar](https://scholar.google.com/citations?user=4lPZnEAAAAAJ) · [Hugging Face](https://huggingface.co/birgermoell) · [LinkedIn](https://www.linkedin.com/in/birgermoell)
+
+## How well does AI work in your language?
+
+A model can write fluent Swedish and still miss a clinical detail. I build tests that let people inspect where models succeed and where they fail.
+
+- [Europa Eval](https://github.com/BirgerMoell/europa-eval) and [Europa Alignment](https://github.com/BirgerMoell/europa-alignment) evaluate model capabilities and safety across 36 OpenEuroLLM languages.
+- [Svenska RL](https://github.com/BirgerMoell/svenska-rl) is a collection of Swedish reinforcement learning environments. You can pick a task, build an environment, and show what a model learned.
+- [TT Text Judge](https://github.com/BirgerMoell/tt-text-judge) evaluates Swedish writing against the editorial guidance in *TT-språket*.
+- [Swedish Medical LLM Benchmark](https://github.com/BirgerMoell/swedish-medical-benchmark) tests how models answer medical questions in Swedish. [Read the paper](https://doi.org/10.3389/frai.2025.1557920).
+
+## Health records people can use
+
+I want patients to be able to take their records with them, read them, and choose which tools can use them. These projects cover different parts of that process.
+
+| Project | What you can do |
 | --- | --- |
-| [AI Sweden](https://www.ai.se/sv/ai-labs/sprakteknologier-nlu) | Senior Research Scientist in the NLU team, working on language models and applied language technology for Swedish and European needs |
-| [Uppsala University](https://www.uu.se/en/contact-and-organisation/staff?query=N26-41) | Senior Lecturer in Computational Linguistics, teaching and researching NLP, speech technology, and AI in healthcare |
-| [Eir Space](https://eir.space/) | Co-founder, building privacy-first health tools that help people understand and use their own health data |
-| [Open Source](https://github.com/BirgerMoell) | Medical AI benchmarks, health data tools, Swedish NLP resources, local-first apps, datasets, and models |
+| [Eir Data Liberator](https://github.com/BirgerMoell/eir-data-liberator) | Export your medical records through connectors to healthcare portals. |
+| [Health.md](https://github.com/BirgerMoell/health-md-standard) | Organize health data in an open format that people and language models can read. |
+| [Eir Open](https://github.com/Eir-Space/eir-open) | Explore local record viewers, medication lookup, and tools for finding care in Sweden. |
+| [Open Medical Scribe](https://github.com/BirgerMoell/open-medical-scribe) | Transcribe clinical conversations and generate draft notes with components you can swap out. |
 
-## What I Work On
+My clinical work also informs the [CBT self-help library](https://birgermoell.com/library), with structured programs for ADHD, autism, social anxiety, and trauma.
 
-- Medical AI evaluation: benchmarks and methods for testing how language models reason in clinical contexts.
-- Privacy-first health software: tools that keep sensitive health data local and useful.
-- Speech technology for diagnostics: acoustic and language-based signals for clinical assessment.
-- Swedish and Nordic language technology: models, datasets, and evaluation resources for underrepresented language contexts.
-- Human-centered AI: clinical safety, harm reduction, explainability, and tools that fit real workflows.
+## Speech and clinical research
 
-## Flagship Projects
+Try saying *pa-ta-ka* several times in a row. The timing of those syllables is one way to study speech motor control. [Pataka Test](https://github.com/BirgerMoell/pataka-test) uses audio processing and machine learning to automate that assessment.
 
-### [Eir Open](https://github.com/Eir-Space/eir-open)
-
-Open-source infrastructure for privacy-first health AI. Eir Open brings together health data standards, medication lookup tools, local medical apps, clinical documentation experiments, and agent-ready modules for building patient-centered health systems.
-
-Highlights:
-
-- Local-first tools for viewing and working with Swedish medical records.
-- Medication lookup resources for Swedish and US medications.
-- [Health.md](https://github.com/Eir-Space/eir-open/tree/main/open-health-standard/health-md-standard), a lightweight standard for LLM-readable health records.
-- Open medical scribe experiments that run locally.
-- Swedish provider discovery and care navigation tooling.
-
-### [Swedish Medical LLM Benchmark](https://github.com/BirgerMoell/swedish-medical-benchmark)
-
-A benchmark and evaluation framework for assessing large language models in the Swedish medical domain.
-
-The work was published in *Frontiers in Artificial Intelligence*:
-
-> Moëll, B., Farestam, F., & Beskow, J. (2025). [Swedish Medical LLM Benchmark: development and evaluation of a framework for assessing large language models in the Swedish medical domain](https://doi.org/10.3389/frai.2025.1557920). *Frontiers in Artificial Intelligence*, 8, 1557920.
-
-### [Health Journal](https://github.com/BirgerMoell/health-journal)
-
-An exploration of AI-assisted personal health management through journaling interfaces, where the interaction model matters as much as the model itself.
-
-Related paper:
-
-> Moëll, B., & Aronsson, F. S. (2025). Journaling with large language models: a novel UX paradigm for AI-driven personal health management. *Frontiers in Artificial Intelligence*, 8, 1567580.
-
-### [Pataka Test](https://github.com/BirgerMoell/pataka-test)
-
-Audio processing and machine learning tools for automatic evaluation of the Pataka test, used in speech-language pathology and motor speech assessment.
-
-## Research
-
-My research focuses on the bridge between advanced AI methods and clinical utility.
-
-Recent themes include:
-
-- Evaluation of large language models in medical reasoning.
-- Speech and language markers for neurological and psychological assessment.
-- Harm reduction strategies for safe use of generative AI in healthcare.
-- Synthetic clinical data and model evaluation.
-- Human-AI interaction for personal health tools.
-
-Selected publications:
+<details>
+<summary>Selected publications</summary>
 
 - **High-accuracy prediction of mental health scores from English BERT embeddings trained on LLM-generated synthetic self-reports**  
   *Frontiers in Digital Health*, 2026.
@@ -89,27 +55,14 @@ Selected publications:
 - **Multimodal capture of patient behaviour for improved detection of early dementia**  
   *Frontiers in Computer Science*, 2021.
 
-More: [Google Scholar](https://scholar.google.com/citations?user=4lPZnEAAAAAJ&hl=en)
+</details>
 
-## Models, Datasets, and Tools
+## Writing and teaching
 
-I publish experimental models, datasets, and demos on [Hugging Face](https://huggingface.co/birgermoell), including:
+At Uppsala I teach computational linguistics and information retrieval. I also write about what happens when people bring AI into the classroom, the clinic, and everyday life.
 
-- Clinical and Swedish-language LLM experiments.
-- Swedish medical benchmark datasets.
-- Speech and health-related datasets.
-- Local model demos and comparison tools.
+- [What Students Actually Did With AI](https://birgermoell.com/blog/what-students-did-with-ai)
+- [The Patient Should Be the Integration Point](https://birgermoell.com/blog/patient-as-integration-point)
+- [The 2026 Fully Open LLM Training Guide](https://birgermoell.com/blog/fully-open-llm-training-guide-2026)
 
-## Teaching
-
-At Uppsala University, I teach and supervise in computational linguistics and language technology, including information retrieval and research-oriented language technology projects.
-
-## Links
-
-- Website: [birgermoell.com](https://birgermoell.com/)
-- GitHub: [github.com/BirgerMoell](https://github.com/BirgerMoell)
-- Google Scholar: [Birger Moëll](https://scholar.google.com/citations?user=4lPZnEAAAAAJ&hl=en)
-- Hugging Face: [huggingface.co/birgermoell](https://huggingface.co/birgermoell)
-- Uppsala University: [staff profile](https://www.uu.se/en/contact-and-organisation/staff?query=N26-41)
-- AI Sweden: [NLU team](https://www.ai.se/sv/ai-labs/sprakteknologier-nlu)
-- Eir Space: [eir.space](https://eir.space/)
+Away from code, I explore perception and consciousness through [watercolours and sketches](https://birgermoell.com/art).
